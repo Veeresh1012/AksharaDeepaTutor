@@ -60,3 +60,40 @@ The application helps students improve learning through:
 5️⃣ Weak topics are identified
         ↓
 6️⃣ Progress & completion are tracked
+```
+
+---
+
+# 🚀 Future Enhancements
+
+🔐 Firebase Integration  
+☁️ Cloud Data Synchronization  
+🤖 AI-generated quizzes  
+⏰ Study reminders  
+📊 Advanced analytics dashboard  
+🌐 Multi-language support  
+🏆 Gamification system  
+
+---
+
+# 🎯 Project Objective
+
+The main objective of **AksharaDeepaTutor** is to create an engaging and personalized learning platform for SSLC students by combining educational content with quiz-based performance analysis.
+
+---
+
+# 📂 Project Type
+
+📘 Educational Android Application Prototype
+
+---
+
+# 👨‍💻 Developed For
+
+🎓 **VTU Internship Program – MindMatrix**
+
+---
+
+# ✍️ Author
+
+👤 **Veeresh Angadi**
