@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+
+        android:allowBackup="true"
+
+        android:dataExtractionRules="@xml/data_extraction_rules"
+
+        android:fullBackupContent="@xml/backup_rules"
+
+        android:icon="@mipmap/ic_launcher"
+
+        android:label="@string/app_name"
+
+        android:roundIcon="@mipmap/ic_launcher_round"
+
+        android:supportsRtl="true"
+
+        android:theme="@style/Theme.AksharaDeepaTutor">
+
+        <activity
+            android:name=".ui.subjects.TopicDetailActivity"/>
+
+        <activity
+            android:name=".ui.quiz.QuizHubActivity"/>
+
+        <activity
+            android:name=".ui.subjects.SubjectLearningActivity"/>
+
+        <activity
+            android:name=".ui.quiz.QuizResultActivity"/>
+
+        <activity
+            android:name=".ui.subjects.ConceptDetailActivity"/>
+
+        <activity
+            android:name=".ui.subjects.ChapterDetailActivity"/>
+
+        <activity
+            android:name=".ui.progress.ResultsActivity"/>
+
+        <activity
+            android:name=".ui.quiz.QuizActivity"/>
+
+        <activity
+            android:name=".ui.subjects.ChapterActivity"/>
+
+        <activity
+            android:name=".MainActivity"
+
+            android:exported="true">
+
+            <intent-filter>
+
+                <action
+                    android:name="android.intent.action.MAIN"/>
+
+                <category
+                    android:name="android.intent.category.LAUNCHER"/>
+
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>
