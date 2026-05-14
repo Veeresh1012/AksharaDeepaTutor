@@ -1,77 +1,62 @@
-# AksharaDeepaTutor
+# 📚 AksharaDeepaTutor – Smart Learning App for SSLC Students
 
-AksharaDeepaTutor is an Android-based educational learning application designed for SSLC students.  
-The application helps students improve learning through chapter-wise study materials, quiz practice, progress tracking, and weak-topic analysis.
+🎓 **AksharaDeepaTutor** is an Android-based educational learning application designed specifically for **SSLC students** to make learning smarter, structured, and interactive.
 
----
-
-## Features
-
-- Subject-wise learning modules
-- Chapter-wise navigation
-- Interactive MCQ quizzes
-- Quiz score calculation
-- Adaptive weak-topic identification
-- Chapter completion tracking
-- Performance analytics dashboard
-- Result analysis and feedback
-- Offline local data storage
+The application helps students improve learning through:
+- 📖 Chapter-wise study materials
+- 🧠 Interactive quiz practice
+- 📊 Performance tracking
+- 🎯 Weak-topic identification
+- 📈 Learning analytics
 
 ---
 
-## Subjects Included
+# ✨ Features
 
-- Science
-- Mathematics
-- Social Science
-
----
-
-## Technologies Used
-
-- Kotlin
-- Android Studio
-- XML Layouts
-- RecyclerView
-- SharedPreferences
-- Material Design Components
+✅ Subject-wise learning modules  
+✅ Chapter-wise navigation  
+✅ Interactive MCQ quizzes  
+✅ Quiz score calculation  
+✅ Adaptive weak-topic identification  
+✅ Chapter completion tracking  
+✅ Performance analytics dashboard  
+✅ Result analysis and feedback  
+✅ Offline local data storage  
 
 ---
 
-## Project Workflow
+# 📚 Subjects Included
 
-1. User selects a subject
-2. Chapters are displayed
-3. User starts quiz practice
-4. Scores are calculated
-5. Weak topics are identified
-6. Progress and completion are tracked
+🔬 Science  
+➗ Mathematics  
+🌍 Social Science  
 
 ---
 
-## Future Enhancements
+# 🛠️ Technologies Used
 
-- Firebase integration
-- User authentication
-- Cloud data synchronization
-- AI-generated quizzes
-- Study reminders
-- Advanced analytics dashboard
-
----
-
-## Project Type
-
-Educational Android Application Prototype
+| Technology | Purpose |
+|------------|----------|
+| ☕ Kotlin | Android App Development |
+| 📱 Android Studio | Development Environment |
+| 🎨 XML Layouts | UI Design |
+| 📋 RecyclerView | Dynamic Lists |
+| 💾 SharedPreferences | Local Data Storage |
+| ✨ Material Design Components | Modern UI/UX |
 
 ---
 
-## Developed For
+# ⚙️ Project Workflow
 
-VTU Internship Program – MindMatrix
-
----
-
-## Author
-
-Veeresh Angadi
+```text
+1️⃣ User selects a subject
+        ↓
+2️⃣ Chapters are displayed
+        ↓
+3️⃣ User starts quiz practice
+        ↓
+4️⃣ Scores are calculated
+        ↓
+5️⃣ Weak topics are identified
+        ↓
+6️⃣ Progress & completion are tracked
